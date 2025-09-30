@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(ellipse at top, #202d44 60%, #282828 100%);
+    color: #fff;
+}
+
+.weather-container {
+    background: rgba(20, 26, 42, 0.85);
+    margin: 40px auto;
+    max-width: 680px;
+    border-radius: 22px;
+    box-shadow: 0 6px 40px #000a;
+    padding: 24px 34px 22px 34px;
+    position: relative;
+}
+
+.main-weather {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 38px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.weather-icon {
+    width: 55px; height: 55px;
+    margin-right: 13px;
+}
+
+.temp {
+    font-size: 2.3rem;
+    font-weight: 800;
+    margin-right: 6px;
+    color: #d8e6fb;
+}
+.unit {
+    font-size: 1.15rem;
+    color: #b2c6e8;
+}
+
+.center {
+    text-align: left;
+}
+
+.desc {
+    font-size: 1.36rem;
+    font-weight: 700;
+    color: #fff;
+}
+.range {
+    font-size: 1.1rem;
+    color: #b9c3ed;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.right {
+    text-align: right;
+}
+.location {
+    font-size: 1.11rem;
+    font-weight: 600;
+    color: #e7ecfb;
+}
+.time {
+    font-size: 0.97rem;
+    color: #cfd8e6;
+    margin-top: 3px;
+}
+
+.week-forecast {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    background: rgba(25,25,35,0.36);
+    border-radius: 14px;
+    padding: 16px 10px 7px 10px;
+    margin-bottom: 12px;
+}
+
+.day {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #b7bdcd;
+    border-radius: 10px;
+    padding: 6px 3px;
+    transition: background .18s;
+}
+.day.active,
+.day:hover {
+    background: rgba(213, 221, 255, 0.10);
+    color: #fff;
+}
+.mini-icon {
+    width: 34px; height: 34px;
+    margin-bottom: 2px;
+}
+.high-low {
+    font-size: 1.01rem;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.footer {
+    margin-top: 12px;
+    text-align: right;
+    font-size: .96rem;
+    color: #c6cbe1;
+    opacity: .8;
+}

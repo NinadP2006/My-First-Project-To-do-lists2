@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-top: 100px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+input[type="text"], button {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+#weather-info {
+    margin-top: 20px;
+}
